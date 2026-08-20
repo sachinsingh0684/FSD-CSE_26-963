@@ -1,0 +1,18 @@
+const arr =[1,2,3,4,6,7]
+for(let i=0;i<arr.length;i++){
+    console.log(arr[i])
+}
+console.log(arr.length);
+
+const user={
+    
+}
+
+let i=0;
+while(i<arr.length){
+    console.log(arr[i])
+    i++
+}
+
+
+ 
