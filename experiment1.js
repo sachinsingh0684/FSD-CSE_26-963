@@ -1,7 +1,5 @@
 const EventEmitter = require('events');
 const event = new EventEmitter();
-
-// Custom EventEmitter
 event.on('greet', () => {
     console.log("Hello! Welcome to Node.js");
 });
@@ -25,7 +23,6 @@ event.on('mouseover', () => {
 event.emit('click');
 event.emit('mouseover');
 
-// Event Loop
 console.log("Start");
 
 setTimeout(() => {
