@@ -1,6 +1,5 @@
 const fs = require('fs/promises');
 const file = 'student.txt';
-
 async function main() {
   try {
     await fs.writeFile(file, 'Name: Asha\n');
@@ -15,4 +14,5 @@ async function main() {
     console.error(err.message);
   }
 }
+
 main();
