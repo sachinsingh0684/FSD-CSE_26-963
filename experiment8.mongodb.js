@@ -12,6 +12,9 @@ db.students.insertMany([
     { name: "Neha", age: 23, course: "IT" }
 ]);
 
+
+
+
 // Find students older than 20
 db.students.find({ age: { $gt: 20 } }).toArray();
 
