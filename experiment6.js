@@ -3,7 +3,6 @@ const fs = require('fs');
 
 const app = express();
 
-// Create HTML files
 fs.mkdirSync('pages', { recursive: true });
 
 fs.writeFileSync('pages/home.html', `
