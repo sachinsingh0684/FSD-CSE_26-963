@@ -20,6 +20,7 @@ const root = {
   }
 };
 
+
 const app = express();
 app.all('/graphql', createHandler({ schema, rootValue: root }));
 app.listen(3000, () => console.log('http://localhost:3000/graphql'));
