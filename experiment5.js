@@ -7,8 +7,6 @@ let students = [
     { id: 1, name: "Sachin" },
     { id: 2, name: "Rahul" }
 ];
-
-// GET
 app.get('/students', (req, res) => {
     res.json(students);
 });
